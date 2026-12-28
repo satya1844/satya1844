@@ -25,7 +25,7 @@ I believe learning is a continuous journey, and I thrive in environments where e
 - **Email:** [satyavinay0527@gmail.com](mailto:satyavinay0527@gmail.com)
 - **LinkedIn:** [satya-durga-vinay-damarasing](https://www.linkedin.com/in/satya-durga-vinay-damarasing-03ba41278/)
 - **Instagram:** [@aytasxx](https://www.instagram.com/aytasxx)
-- **Portfolio:** (Coming soon!)
+- **Portfolio:** (https://thevinay.tech)
 
 ---
 
